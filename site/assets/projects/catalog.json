@@ -10,7 +10,8 @@
         "source": "https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633273.html",
         "caption": "에어 하우스 · 공식 공간 콘셉트",
         "alt": "DRIVE 에어 하우스의 타이어 형태 공연 공간 콘셉트",
-        "type": "photo"
+        "type": "photo",
+        "visibility": "public-reference"
       },
       {
         "file": "music-world.webp",
@@ -19,7 +20,8 @@
         "source": "https://www.hankooktire.com/global/ko/company/media-list/media-detail.633390.html",
         "caption": "월드 디제이 페스티벌 · 공식 포스터",
         "alt": "DRIVE 월드 디제이 페스티벌 2026 포스터",
-        "type": "poster"
+        "type": "poster",
+        "visibility": "public-reference"
       },
       {
         "file": "music-s2o.webp",
@@ -28,7 +30,8 @@
         "source": "https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633540.html",
         "caption": "S2O KOREA · 공식 포스터",
         "alt": "DRIVE S2O KOREA 2026 포스터",
-        "type": "poster"
+        "type": "poster",
+        "visibility": "public-reference"
       }
     ],
     "name": "DRIVE 뮤직 프로젝트"
@@ -44,7 +47,8 @@
         "source": "https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633837.html",
         "caption": "GAS & JUICE · 한국타이어 공식 행사 이미지",
         "alt": "DRIVE CARMEET GAS & JUICE 공식 행사 포스터",
-        "type": "poster"
+        "type": "poster",
+        "visibility": "public-reference"
       }
     ],
     "name": "DRIVE CARMEET · Vol.2 / Vol.3"
@@ -60,7 +64,8 @@
         "source": "https://www.musinsa.com/products/6310159",
         "caption": "DRIVE × MIRAE · 기존 차량용 디퓨저",
         "alt": "검은색 원형 DRIVE 차량용 디퓨저의 앞면",
-        "type": "product"
+        "type": "product",
+        "visibility": "public-reference"
       },
       {
         "file": "projects/fragrance-detail.webp",
@@ -69,7 +74,8 @@
         "source": "https://www.musinsa.com/products/6310159",
         "caption": "DRIVE × MIRAE · 제품 디테일",
         "alt": "DRIVE 차량용 디퓨저의 뒷면과 고리",
-        "type": "product"
+        "type": "product",
+        "visibility": "public-reference"
       }
     ],
     "name": "DRIVE 향 프로젝트 시즌2 기획"
@@ -85,7 +91,8 @@
         "source": "https://www.jejuair.net/ko/premium/sportsMembership/main.do",
         "caption": "제주항공 · 스포츠 멤버십 공식 이미지",
         "alt": "스포츠 여행과 장비 운송을 소개하는 제주항공 공식 이미지",
-        "type": "photo"
+        "type": "photo",
+        "visibility": "public-reference"
       },
       {
         "file": "projects/sports-promo.webp",
@@ -94,14 +101,15 @@
         "source": "https://biz.newdaily.co.kr/site/data/html/2025/04/21/2025042100148.html",
         "caption": "2025 스포츠 페스티벌 · 제주항공 제공 / 뉴데일리",
         "alt": "2025 스포츠 페스티벌의 스포츠·골프·자전거 혜택 안내표",
-        "type": "screen"
+        "type": "screen",
+        "visibility": "public-reference"
       }
     ],
     "name": "제주항공 스포츠 페스티벌"
   },
   "growth": {
     "layout": "story",
-    "context": "공개 매체소개서에 실린 제주항공 부가서비스 알림톡 예시와 공식 수하물 이미지입니다. 실제 발송 문구는 시점과 고객 조건에 따라 달라집니다.",
+    "context": "수하물 서비스를 소개하는 제주항공 공개 사진입니다. 내부 발송 화면과 운영 조건표는 포함하지 않았습니다.",
     "images": [
       {
         "file": "projects/baggage-photo.webp",
@@ -110,16 +118,8 @@
         "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/prePurchaseBaggage.do",
         "caption": "여행 준비 · 제주항공 공식 수하물 이미지",
         "alt": "여행용 가방에 옷과 여행 물품을 준비한 모습",
-        "type": "photo"
-      },
-      {
-        "file": "projects/message-screen.webp",
-        "width": 321,
-        "height": 536,
-        "source": "https://emcg.co.kr/wp-content/uploads/2025/12/EMCG-%EC%B5%9C%EC%8B%A0-%EC%A0%84%EC%B2%B4-%EB%A7%A4%EC%B2%B4%EC%86%8C%EA%B0%9C-%EC%9A%94%EC%95%BD_final.pdf#page=19",
-        "caption": "부가서비스 알림톡 · EMCG 공개 매체소개서 19쪽",
-        "alt": "좌석·수하물·기내식 구매 링크를 안내하는 제주항공 알림톡 공개 화면",
-        "type": "screen"
+        "type": "photo",
+        "visibility": "public-reference"
       }
     ],
     "name": "부가서비스 알림톡 기획 및 개발"
@@ -135,14 +135,15 @@
         "source": "https://www.jejuair.net/ko/additionalService/service/preorderedSeat.do",
         "caption": "제주항공 · 사전 좌석 구매 공식 이미지",
         "alt": "제주항공 좌석에 앉아 여행을 준비하는 승객",
-        "type": "photo"
+        "type": "photo",
+        "visibility": "public-reference"
       }
     ],
     "name": "48시간 특가 좌석 알림톡 개발"
   },
   "senior": {
     "layout": "service-trio",
-    "context": "고객의 공항 이용 과정을 보여주는 현재 제주항공 공식 서비스 사진입니다. 당시 시니어 케어 기획의 출시 성과를 뜻하지 않습니다.",
+    "context": "공항 이용 지원을 설명하기 위한 공개 참고 사진입니다. 본인이 기획한 서비스의 출시 사진은 아닙니다.",
     "images": [
       {
         "file": "projects/senior-hero.webp",
@@ -151,25 +152,8 @@
         "source": "https://www.jejuair.net/ko/linkService/help/main.do?index=4",
         "caption": "공항 이용 · 제주항공 공식 서비스 이미지",
         "alt": "제주항공 카운터 앞에서 짐을 든 여행객",
-        "type": "photo"
-      },
-      {
-        "file": "projects/assistance-1.webp",
-        "width": 640,
-        "height": 340,
-        "source": "https://www.jejuair.net/ko/linkService/help/main.do?index=4",
-        "caption": "수속 안내 · 공식 서비스 이미지",
-        "alt": "공항 직원이 여권을 확인하며 수속을 돕는 모습",
-        "type": "photo"
-      },
-      {
-        "file": "projects/assistance-3.webp",
-        "width": 640,
-        "height": 340,
-        "source": "https://www.jejuair.net/ko/linkService/help/main.do?index=4",
-        "caption": "탑승 안내 · 공식 서비스 이미지",
-        "alt": "탑승구에서 승객을 안내하는 직원",
-        "type": "photo"
+        "type": "photo",
+        "visibility": "public-reference"
       }
     ],
     "name": "시니어 케어 / 공항 케어 서비스 기획"
@@ -185,7 +169,8 @@
         "source": "https://www.immfly.com/solutions/entertainment",
         "caption": "Immfly · 기내 엔터테인먼트 사용 장면",
         "alt": "기내에서 태블릿으로 영화와 콘텐츠를 탐색하는 승객",
-        "type": "photo"
+        "type": "photo",
+        "visibility": "public-reference"
       },
       {
         "file": "projects/wifi-2.webp",
@@ -194,68 +179,59 @@
         "source": "https://www.immfly.com/solutions/entertainment",
         "caption": "Immfly · 모바일 콘텐츠·광고 화면",
         "alt": "기내 엔터테인먼트의 모바일 화면 예시",
-        "type": "screen"
+        "type": "screen",
+        "visibility": "public-reference"
       }
     ],
     "name": "기내 와이파이 서비스 도입 검토"
   },
   "upgrade": {
-    "layout": "pair",
-    "context": "제주항공이 공개한 비즈니스 라이트 기내·좌석 사진입니다. 실제 좌석을 먼저 보고 사전 구매 서비스의 역할을 이해할 수 있게 구성했습니다.",
+    "layout": "evidence",
+    "context": "본인이 제공한 비즈니스 라이트 운영 안내물입니다. 서비스 기획·출시 경험과 안내물 디자인 제작의 역할을 구분합니다.",
     "images": [
       {
-        "file": "projects/business-hero.webp",
-        "width": 1800,
-        "height": 1201,
-        "source": "https://www.jejuair.net/ko/premium/businesslite/main.do",
-        "caption": "비즈니스 라이트 · 공식 기내 사진",
-        "alt": "비즈니스 라이트의 좌석과 통로가 보이는 기내 전경",
-        "type": "photo"
+        "file": "projects/evidence/business-poster-1.webp",
+        "width": 1533,
+        "height": 2200,
+        "source": "assets/projects/evidence/business-poster-1.webp",
+        "source_kind": "provided",
+        "source_document": "JejuAir_AirShop2505_businessLITE.pdf · 1쪽",
+        "caption": "비즈니스 라이트 · 사전 업그레이드 안내물 1",
+        "alt": "비즈니스 라이트 · 사전 업그레이드 안내물 1",
+        "type": "poster",
+        "group": "guide",
+        "detail": "",
+        "visibility": "customer-facing"
       },
       {
-        "file": "projects/business-1.webp",
-        "width": 1200,
-        "height": 760,
-        "source": "https://www.jejuair.net/ko/premium/businesslite/main.do",
-        "caption": "비즈니스 라이트 · 공식 좌석 사진",
-        "alt": "넓은 좌석 간격과 다리 받침대를 갖춘 비즈니스 라이트 좌석",
-        "type": "photo"
+        "file": "projects/evidence/business-poster-2.webp",
+        "width": 1533,
+        "height": 2200,
+        "source": "assets/projects/evidence/business-poster-2.webp",
+        "source_kind": "provided",
+        "source_document": "JejuAir_AirShop2505_businessLITE.pdf · 2쪽",
+        "caption": "비즈니스 라이트 · 사전 업그레이드 안내물 2",
+        "alt": "비즈니스 라이트 · 사전 업그레이드 안내물 2",
+        "type": "poster",
+        "group": "guide",
+        "detail": "",
+        "visibility": "customer-facing"
       }
     ],
-    "name": "비즈니스 라이트 좌석 사전 업그레이드"
+    "name": "비즈니스 라이트 좌석 사전 업그레이드",
+    "groups": [
+      {
+        "id": "guide",
+        "title": "공항에 가기 전에, 더 넓은 좌석을 선택하도록.",
+        "description": "사전 업그레이드의 이용 방법과 혜택을 안내하는 2025년 5월 자료입니다.",
+        "layout": "portraits"
+      }
+    ]
   },
   "d2c": {
     "layout": "screens",
-    "context": "제주항공 공식 회원 혜택 안내에 공개된 프로모션 코드·예약 화면입니다. 쿠폰 지급 조건을 설명하기 위한 관련 서비스 자료이며, 프로젝트 당시 화면설계서 원본이 아닙니다.",
-    "images": [
-      {
-        "file": "projects/benefits-1.webp",
-        "width": 636,
-        "height": 276,
-        "source": "https://www.jejuair.net/ko/memberBenefit/memberBenefit.do",
-        "caption": "회원 혜택 · 공식 프로모션 코드 화면",
-        "alt": "제주항공 프로모션 코드 확인 화면",
-        "type": "screen"
-      },
-      {
-        "file": "projects/benefits-2.webp",
-        "width": 320,
-        "height": 140,
-        "source": "https://www.jejuair.net/ko/memberBenefit/memberBenefit.do",
-        "caption": "혜택 적용 · 공식 항공권 검색 화면",
-        "alt": "프로모션 혜택을 입력하는 항공권 검색 화면",
-        "type": "screen"
-      },
-      {
-        "file": "projects/benefits-3.webp",
-        "width": 320,
-        "height": 140,
-        "source": "https://www.jejuair.net/ko/memberBenefit/memberBenefit.do",
-        "caption": "혜택 적용 · 공식 운임 선택 화면",
-        "alt": "혜택이 반영된 제주항공 운임 선택 화면",
-        "type": "screen"
-      }
-    ],
+    "context": "프로젝트 경험을 바탕으로 고객의 이용 흐름을 요약했습니다. 실제 시스템 화면이나 내부 정책은 공개하지 않습니다.",
+    "images": [],
     "name": "D2C 채널 마케팅 고도화"
   },
   "bundle": {
@@ -269,7 +245,8 @@
         "source": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/prePurchaseBaggage.do",
         "caption": "수하물 · 제주항공 공식 이미지",
         "alt": "여행을 위해 짐을 챙긴 캐리어",
-        "type": "photo"
+        "type": "photo",
+        "visibility": "public-reference"
       },
       {
         "file": "projects/meal-1.webp",
@@ -278,7 +255,8 @@
         "source": "https://www.jejuair.net/ko/additionalService/service/preorderedMeal.do",
         "caption": "불고기덮밥 · 공식 기내식 이미지",
         "alt": "제주항공 불고기덮밥 기내식",
-        "type": "product"
+        "type": "product",
+        "visibility": "public-reference"
       },
       {
         "file": "projects/meal-2.webp",
@@ -287,7 +265,8 @@
         "source": "https://www.jejuair.net/ko/additionalService/service/preorderedMeal.do",
         "caption": "기내식 · 공식 메뉴 이미지",
         "alt": "제주항공의 여러 기내식 메뉴",
-        "type": "product"
+        "type": "product",
+        "visibility": "public-reference"
       }
     ],
     "name": "B2B 시스템 부가서비스 세트 출시"
@@ -303,7 +282,8 @@
         "source": "https://news.nate.com/view/20240930n04548",
         "caption": "온라인 면세 사전예약 · 제주항공 제공 / 파이낸셜뉴스",
         "alt": "기내 면세 사전예약 상품을 소개하는 제주항공 승무원",
-        "type": "photo"
+        "type": "photo",
+        "visibility": "public-reference"
       }
     ],
     "name": "롯데면세점 기내면세 온라인 예약"
@@ -319,7 +299,8 @@
         "source": "https://www.roundel.cc/CS/?bmode=view&idx=12373248",
         "caption": "라운델 · 자전거 케이스 이용 안내",
         "alt": "공항에서 이용하는 라운델 자전거 케이스",
-        "type": "poster"
+        "type": "poster",
+        "visibility": "public-reference"
       },
       {
         "file": "bike-case.webp",
@@ -328,75 +309,224 @@
         "source": "https://static.jejuair.net/hpgg/resources/images/etc/img_carringbag_spec_1.jpg",
         "caption": "제주항공 · 케이스 규격 안내",
         "alt": "제주항공 하드 케이스의 규격과 형태",
-        "type": "product"
+        "type": "product",
+        "visibility": "public-reference"
       }
     ],
     "name": "자전거 케이스 대여 서비스 리뉴얼"
   },
   "care": {
-    "layout": "service-trio",
-    "context": "제주항공이 공개한 어린이 안심 케어의 공항 응대 장면입니다.",
+    "layout": "evidence",
+    "context": "본인이 제공한 제주항공 안내물입니다. 예약 서비스 기획 경험을 설명하는 운영 자료이며, 안내물의 시각 디자인을 직접 제작했다는 의미는 아닙니다.",
     "images": [
       {
-        "file": "care.webp",
-        "width": 1280,
-        "height": 854,
-        "source": "https://www.jejumaeil.net/news/articleView.html?idxno=331832",
-        "caption": "어린이 안심 케어 · 제주항공 제공",
-        "alt": "어린이 승객에게 케어 서비스 물품을 건네는 직원",
-        "type": "photo"
-      },
-      {
-        "file": "projects/assistance-4.webp",
-        "width": 640,
-        "height": 340,
-        "source": "https://www.jejuair.net/ko/linkService/help/main.do?index=4",
-        "caption": "공항에서 만나기 · 제주항공 공식 사진",
-        "alt": "어린이 승객을 맞이하는 공항 직원",
-        "type": "photo"
-      },
-      {
-        "file": "projects/assistance-5.webp",
-        "width": 640,
-        "height": 340,
-        "source": "https://www.jejuair.net/ko/linkService/help/main.do?index=4",
-        "caption": "이동·탑승 안내 · 제주항공 공식 사진",
-        "alt": "제주항공 공항 직원들이 안내하는 모습",
-        "type": "photo"
+        "file": "projects/evidence/care-poster-1.webp",
+        "width": 1584,
+        "height": 2200,
+        "source": "assets/projects/evidence/care-poster-1.webp",
+        "source_kind": "provided",
+        "source_document": "JejuAir_AirShop2501_Children’sSafetyCare_O.pdf · 1쪽",
+        "caption": "어린이 안심 케어 · 기내 안내물 전체",
+        "alt": "어린이 안심 케어 · 기내 안내물 전체",
+        "type": "poster",
+        "group": "guide",
+        "detail": "",
+        "visibility": "customer-facing"
       }
     ],
-    "name": "어린이 안심 케어 리뉴얼·온라인 예약"
+    "name": "어린이 안심 케어 리뉴얼·온라인 예약",
+    "groups": [
+      {
+        "id": "guide",
+        "title": "부모가 확인해야 할 내용을 한 장에.",
+        "description": "이용 대상, 신청 방법과 안내 사항을 함께 볼 수 있는 실제 안내물입니다. 2025년 자료로, 2023년 온라인 예약 출시 당시 화면과는 구분해 소개합니다.",
+        "layout": "portrait"
+      }
+    ],
+    "cover": {
+      "file": "care.webp",
+      "width": 1280,
+      "height": 854,
+      "source": "https://www.jejumaeil.net/news/articleView.html?idxno=331832",
+      "caption": "어린이 안심 케어 · 제주항공 제공",
+      "alt": "어린이 승객에게 케어 서비스 물품을 건네는 직원",
+      "type": "photo"
+    }
   },
   "bike-case": {
-    "layout": "single",
-    "context": "실물 케이스와 사용 규격을 보여주는 당시 제주항공 공식 안내 자료입니다.",
+    "layout": "evidence",
+    "context": "본인이 제공한 완성 제품 사진입니다. 제조사 협의 문서와 제작 요청서는 제외했습니다.",
     "images": [
       {
-        "file": "bike-case.webp",
-        "width": 984,
-        "height": 554,
-        "source": "https://static.jejuair.net/hpgg/resources/images/etc/img_carringbag_spec_1.jpg",
-        "caption": "신규 하드 케이스 · 제주항공 공식 규격 이미지",
-        "alt": "자전거 운송용 하드 케이스 규격과 사용 모습",
-        "type": "product"
+        "file": "projects/evidence/move-photo-170140393.webp",
+        "width": 1280,
+        "height": 960,
+        "source": "assets/projects/evidence/move-photo-170140393.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "제주항공 × MOVE · 커스텀 하드 케이스 앞면",
+        "alt": "제주항공 × MOVE · 커스텀 하드 케이스 앞면",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
+      },
+      {
+        "file": "projects/evidence/move-photo-01.webp",
+        "width": 1280,
+        "height": 960,
+        "source": "assets/projects/evidence/move-photo-01.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "제주항공 전용 로고와 제품 외관",
+        "alt": "제주항공 전용 로고와 제품 외관",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
+      },
+      {
+        "file": "projects/evidence/move-photo-02.webp",
+        "width": 1280,
+        "height": 960,
+        "source": "assets/projects/evidence/move-photo-02.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "제품 형태와 외관 확인",
+        "alt": "제품 형태와 외관 확인",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
+      },
+      {
+        "file": "projects/evidence/move-photo-03.webp",
+        "width": 1280,
+        "height": 960,
+        "source": "assets/projects/evidence/move-photo-03.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "하드 케이스 전면과 바퀴 구조",
+        "alt": "하드 케이스 전면과 바퀴 구조",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
+      },
+      {
+        "file": "projects/evidence/move-photo-04.webp",
+        "width": 1280,
+        "height": 960,
+        "source": "assets/projects/evidence/move-photo-04.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "상단 손잡이와 이동 방향 표시",
+        "alt": "상단 손잡이와 이동 방향 표시",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
+      },
+      {
+        "file": "projects/evidence/move-photo-05.webp",
+        "width": 1280,
+        "height": 960,
+        "source": "assets/projects/evidence/move-photo-05.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "전면 패널과 잠금 구조",
+        "alt": "전면 패널과 잠금 구조",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
+      },
+      {
+        "file": "projects/evidence/move-photo-06.webp",
+        "width": 1280,
+        "height": 960,
+        "source": "assets/projects/evidence/move-photo-06.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "뒷면 그래픽과 지지 구조",
+        "alt": "뒷면 그래픽과 지지 구조",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
+      },
+      {
+        "file": "projects/evidence/move-photo-07.webp",
+        "width": 960,
+        "height": 1280,
+        "source": "assets/projects/evidence/move-photo-07.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "측면 두께와 손잡이",
+        "alt": "측면 두께와 손잡이",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
+      },
+      {
+        "file": "projects/evidence/move-photo-08.webp",
+        "width": 960,
+        "height": 1280,
+        "source": "assets/projects/evidence/move-photo-08.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "측면 바퀴와 하단 보호 구조",
+        "alt": "측면 바퀴와 하단 보호 구조",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
+      },
+      {
+        "file": "projects/evidence/move-photo-09.webp",
+        "width": 1280,
+        "height": 960,
+        "source": "assets/projects/evidence/move-photo-09.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "상단 및 뒷면 마감",
+        "alt": "상단 및 뒷면 마감",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
+      },
+      {
+        "file": "projects/evidence/move-photo-172401324.webp",
+        "width": 1280,
+        "height": 960,
+        "source": "assets/projects/evidence/move-photo-172401324.webp",
+        "source_kind": "provided",
+        "source_document": "신규캐링백 사진 · 본인 제공",
+        "caption": "내부 휠 수납 구성",
+        "alt": "내부 휠 수납 구성",
+        "type": "photo",
+        "group": "product",
+        "detail": "",
+        "visibility": "finished-product"
       }
     ],
-    "name": "자전거 캐링백 온라인 예약·신규 케이스 도입"
+    "name": "자전거 캐링백 온라인 예약·신규 케이스 도입",
+    "groups": [
+      {
+        "id": "product",
+        "title": "제주항공을 위해 제작한 실제 제품.",
+        "description": "해외 제조사를 발굴하고 현지 미팅·계약을 거쳐 제작·수입한 하드 케이스입니다. 예약 화면뿐 아니라 고객이 실제로 쓰는 제품까지 개선했습니다.",
+        "layout": "photos",
+        "visible": 3
+      }
+    ]
   },
   "pss": {
     "layout": "single",
-    "context": "2021년 차세대 PSS 전환 당시 공개된 홈페이지·모바일 예약 화면 소개 이미지입니다. 담당 범위는 부가서비스 정책·설정·현업 테스트입니다.",
-    "images": [
-      {
-        "file": "projects/pss.webp",
-        "width": 680,
-        "height": 646,
-        "source": "https://www.sidae.com/article/2021102617558052301",
-        "caption": "2021 예약 시스템 개편 · 제주항공 제공 / 시대",
-        "alt": "2021년 개편된 제주항공 웹사이트와 모바일 예약 화면",
-        "type": "screen"
-      }
-    ],
+    "context": "부가서비스 담당 범위의 시스템 전환 경험을 요약했습니다. 실제 운영 시스템 화면은 공개하지 않습니다.",
+    "images": [],
     "name": "차세대 PSS 도입 프로젝트"
   }
 }

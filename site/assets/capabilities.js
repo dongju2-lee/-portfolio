@@ -1,5 +1,12 @@
 'use strict';
 (() => {
+  // A second navigation can legitimately cancel the browser's page transition.
+  for (const name of ['pageswap', 'pagereveal']) {
+    window.addEventListener(name, event => {
+      event.viewTransition?.ready.catch(() => {});
+      event.viewTransition?.finished.catch(() => {});
+    });
+  }
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const hover = matchMedia('(hover: hover) and (min-width: 761px)');
   const capabilities = [...document.querySelectorAll('.capability')];
@@ -80,6 +87,8 @@
       if (event.key === 'Escape') { setOpen(item, false); button.focus(); }
     });
     item.querySelectorAll('a').forEach(link => link.addEventListener('click', async event => {
+      // Project links now navigate to dedicated pages; keep native browser behavior.
+      if (!link.getAttribute('href').startsWith('#')) return;
       event.preventDefault();
       const closing = setOpen(item, false);
       const target = document.getElementById(link.hash.slice(1));
@@ -100,6 +109,26 @@
   const projects = [...document.querySelectorAll('[data-project]')];
   const dock = document.querySelector('.chapter-dock');
   const progress = document.querySelector('.reading-progress');
+  const sectionNav = document.querySelector('.detail-sections');
+  const sectionLinks = [...(sectionNav?.querySelectorAll('a[href^="#"]') || [])];
+  const sectionTargets = sectionLinks.map(link => document.querySelector(link.hash));
+  let activeSection = -1;
+  function updateSectionNav() {
+    if (!sectionNav) return;
+    const threshold = Math.max(120, innerHeight * .22);
+    const atBottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 3;
+    const index = atBottom ? sectionTargets.length - 1 : Math.max(0, sectionTargets.findLastIndex(section => section && section.getBoundingClientRect().top <= threshold));
+    if (index !== activeSection) {
+      activeSection = index;
+      sectionLinks.forEach((link, i) => {
+        if (i === index) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+    const link = sectionLinks[index];
+    sectionNav.style.setProperty('--section-left', `${link.offsetLeft}px`);
+    sectionNav.style.setProperty('--section-width', `${link.offsetWidth}px`);
+  }
   const inView = new Set();
   const animations = new Set();
   let frame = 0;
@@ -136,6 +165,7 @@
     const visuals = [...inView].map(element => ({element, box:element.getBoundingClientRect()}));
     const index = boxes.findLastIndex(box => box.top < height * .42);
     progress.style.transform = `scaleX(${clamp(scrollY / Math.max(1,pageHeight-height))})`;
+    updateSectionNav();
     if (dock && boxes.length) {
       showDock(index >= 0 && boxes.at(-1).bottom >= height * .35);
       if (index >= 0 && index !== current) {
@@ -161,17 +191,25 @@
       if (!entry.isIntersecting) return;
       reveal.unobserve(entry.target);
       entry.target.classList.add('is-visible');
-      animate(entry.target,[{opacity:.2,transform:'translateY(12px)'},{opacity:1,transform:'translateY(0)'}],{duration:760,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'});
+      const media = entry.target.matches('.company-preview,.project-card-image,.media-item');
+      animate(entry.target,
+        media ? [{clipPath:'inset(7% 0 7% 0)',opacity:.6},{clipPath:'inset(0% 0 0% 0)',opacity:1}]
+          : [{opacity:.45,transform:'translateY(12px)'},{opacity:1,transform:'translateY(0)'}],
+        {duration:media ? 850 : 620,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'});
       if (entry.target.matches('.music-art')) entry.target.querySelectorAll('.music-landscape,.music-posters').forEach((image,i) => {
         animate(image,[{opacity:.3,transform:'translateY(8px)'},{opacity:1,transform:'translateY(0)'}],{duration:850,delay:i*100,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'});
       });
     }),{threshold:.08});
-    document.querySelectorAll('.company-card,.company-heading,.capability-stage,.project-copy,.project-visual,.outcome-stage,.insight-stage').forEach(element => reveal.observe(element));
+    document.querySelectorAll('.company-preview,.company-heading,.project-card-image,.media-item,.collection-heading,.capability-stage,.project-copy,.case-context>div,.outcome-stage,.case-reflection>div').forEach(element => reveal.observe(element));
     const visibility = new IntersectionObserver(entries => {
       entries.forEach(entry => entry.isIntersecting ? inView.add(entry.target) : inView.delete(entry.target)); schedule();
     },{rootMargin:'80px'});
     document.querySelectorAll('.project-visual').forEach(element => visibility.observe(element));
   }
+  document.querySelectorAll('.overview h1>span').forEach((line, i) => {
+    animate(line,[{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'translateY(0)'}],
+      {duration:650,delay:i*100,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'});
+  });
   window.addEventListener('scroll',schedule,{passive:true});
   window.addEventListener('resize',refresh,{passive:true});
   window.addEventListener('load',refresh,{once:true});
@@ -190,4 +228,12 @@
   });
   document.addEventListener('visibilitychange',() => {if(document.hidden){cancelAnimationFrame(frame);frame=0;}else refresh();});
   refresh();
+  // Keep previously shared home anchors useful after the page split.
+  if (document.body.classList.contains('portfolio')) {
+    const oldProject = location.hash.slice(1);
+    const ids = ['music','drive','fragrance','care','upgrade','growth','bike-case','bike','sports','dutyfree','d2c','seat48','bundle','senior','wifi','pss'];
+    if (ids.includes(oldProject)) location.replace(`${oldProject}.html`);
+    if (oldProject === 'company-hankook') location.replace('hankook.html');
+    if (oldProject === 'company-jeju') location.replace('jeju.html');
+  }
 })();

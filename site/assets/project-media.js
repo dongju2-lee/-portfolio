@@ -4,6 +4,12 @@
   if (!dialog) return;
   const image = dialog.querySelector('.media-dialog-image');
   const caption = dialog.querySelector('#media-dialog-caption');
+  const sizeButton = dialog.querySelector('.media-dialog-size');
+  sizeButton.addEventListener('click', () => {
+    const original=dialog.classList.toggle('is-original');
+    sizeButton.setAttribute('aria-pressed', String(original));
+    sizeButton.textContent=original?'화면에 맞추기':'원본 크기';
+  });
   const closeButton = dialog.querySelector('.media-dialog-close');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let opener, previousOverflow, closing = false;
@@ -11,6 +17,9 @@
     button.addEventListener('click', () => {
       if (dialog.open || closing) return;
       opener = button;
+      dialog.classList.remove('is-original');
+      sizeButton.setAttribute('aria-pressed','false');
+      sizeButton.textContent='원본 크기';
       image.src = button.dataset.image;
       image.alt = button.querySelector('img').alt;
       caption.textContent = button.dataset.caption;
